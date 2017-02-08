@@ -1,0 +1,1 @@
+Teeme igast võtteid ja värke.
