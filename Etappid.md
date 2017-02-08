@@ -1,0 +1,1 @@
+Igal etappil paneme igast võtteid sisse ja värki.
