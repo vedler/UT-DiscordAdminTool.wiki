@@ -5,4 +5,4 @@ Suur enamus võtetest saab juba kasutajasüsteemiga tehtud, niiet põhimõttelis
 Kasutajasüsteemi tingimused:
 
 * Võimalik sisse logida
-* * asd
+ * asd
