@@ -33,7 +33,7 @@ Järgnev osa tuleb mugava frameworki valimisest, näiteks CodeIgniter ning selle
 
 Antud frameworkiga peaks olema mugavam teha (2/26):
 
-* Mitmekeelset funktsionaalsust, kus keeltefailid on näiteks XMLiga esitatud ning keelte muutmine muudab sisu JS/AJAX abil?
+* Mitmekeelset funktsionaalsust, kus keeltefailid on näiteks XMLiga esitatud (keelte muutmine muudab sisu JS/AJAX abil?) - Siinkohal siis peaks kogu meie lehe sisu, mida me ei lae kuskilt mujalt mingi requestiga sisse olema defineeritud lihtsalt viitega milline string võtta keelefailist ning vastavalt keele valikule võetakse õigest failist samale viidale vastav string sisuks. I.e. meil on element <p lang-id="hello-world"></p> mis täidetakse eesti keele valiku puhul <p lang-id="hello-world">Jou-jou.</p> ja default/inglise keelse settingu puhul <p lang-id="hello-world">Hello world!</p>, XML failix oleks vastavalt siis <hello-world>Jou-jou.</hello-world> ja <hello-world>Hello world!</hello-world>.
  * 2.8 - mitmekeelne kasutajaliides
  * 2.7 - XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
 
