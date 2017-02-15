@@ -52,7 +52,7 @@ Valitud idee võiks näiteks kasutada mingit välist WebSocketi põhist APId, se
 
 Antud võtted oleks (6/26):
 
-* Tooltipid igast asjade puhul
+* Tooltipid igast asjade puhul (mouse hover nt)
  * 1.6 - interaktiivne ehk rakendusesisene abiinfo
 * Optimiseerime cacheimise ja asjadega
  * 3.2 - Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
