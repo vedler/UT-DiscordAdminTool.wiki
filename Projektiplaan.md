@@ -2,7 +2,7 @@
 
 ## Projekti idee
 
-Põhiline idee on ehitada Discord API abil mingisugune management application, mis aitab teha mugavamaks Discordi kasutamise mingitel kindlatel juhtudel või mingi muu idee, mis antud API'd kasutab. Lehel oleks oma enda eraldi kasutajasüsteem, kus on igast autentimisviisid toetatud. Keeleks Node.js, sest sellega peaks olema lihtsam ja arusaadavam lehte luua ning samal ajal ka Discordi ühilduvust kasutada. Frameworkid/library'd mida kasutada võiksime Googledades, oleks Express, Jade ja Stylus.
+Põhiline idee on ehitada Discord API abil mingisugune management application, mis aitab teha mugavamaks Discordi kasutamise mingitel kindlatel juhtudel või mingi muu idee, mis antud API'd kasutab. Lehel oleks oma enda eraldi kasutajasüsteem, kus on igast autentimisviisid toetatud. Keeleks Node.js, sest sellega peaks olema lihtsam ja arusaadavam lehte luua ning samal ajal ka Discordi ühilduvust kasutada. Frameworkid/library'd mida Googeldades soovitatakse on Express, Jade ja Stylus.
 
 ## Kasulikud lingid
 
