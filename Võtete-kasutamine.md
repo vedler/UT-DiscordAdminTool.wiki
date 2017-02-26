@@ -67,4 +67,4 @@ Antud võtted oleks (6/26):
 
 
 Peale kõige selle jääb alles ainult üks võte, mille me saame lihtsalt kuidagi sisse toppida (1/26):
-* 2.6 - Veebilehel sisu esitamine kaardil (siin mõeldakse Google Mapsi nt)
+* 2.5 - Veebilehel sisu esitamine kaardil (siin mõeldakse Google Mapsi nt)
