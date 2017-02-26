@@ -1,1 +1,3 @@
-Welcome to the ut-webdev-jama wiki!
+Projektiplaani leiab siit:
+
+https://github.com/vedler/UT-DiscordAdminTool/wiki/Projektiplaan
