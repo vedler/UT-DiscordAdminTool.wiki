@@ -39,6 +39,11 @@ Võtted: 2.5, 3.3 - 9p - NOT STARTED
 Optimiseerimise teine pool
 Võtted: 3.2, 3.4 - 12p - NOT STARTED
 
+## Prototüüp
+
+Prototüübi leiab siit: [https://www.justinmind.com/usernote/tests/23956605/23957325/23957344/index.html](https://www.justinmind.com/usernote/tests/23956605/23957325/23957344/index.html)
+
+
 ## Kasulikud lingid
 
 Node.js:
