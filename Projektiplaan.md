@@ -16,30 +16,36 @@ Võtted: 1.10, 2.10, 3.6 - 10p - DONE
 ### Etapp 2
 
 Esialgne kasutajasüsteem, sisselogimine,  kasutajate kuvamine, rakenduse testkeskkonna üles seadmine
+
 Võtted: 1.1, 1.2, 2.9, 1.8, 1.3, 3.5 - 13p - PARTIALLY FINISHED
 
 Tehtud: rakenduse testkeskkonna üles seadmine Azureis, esialgne visuaalne pool logimise ja registreerimise lehtedel
+
 Edasi lükatud: Andmebaasiga seotud osad
 
 ### Etapp 3
 
 Lehe komponentide laadimise ehtamine, mitmekeelsuse põhi, andmete kuvamine AJAX, JS ja muude asjade abil
+
 Võtted: 2.8, 2.7, 1.7, 1.6, 1.9, 1.5, 1.4 - 11p - NOT STARTED
 
 ### Etapp 4
 
 Discord APIga ühendamine, kasutajaõiguste ja nende muutmise süsteem, autentimismeetodid
 PS: Võimalik, et tõstame siit eelmisesse etappi asju
+
 Võtted: 2.2, 2.3, 3.1, 2.6, 2.1, 2.4 - 21p - NOT STARTED
 
 ### Etapp 5
 
 Muude funktsionaalsuste lisamine (Google Maps), testide üles seadmine
+
 Võtted: 2.5, 3.3 - 9p - NOT STARTED
 
 ### Etapp 6
 
 Optimiseerimise teine pool
+
 Võtted: 3.2, 3.4 - 12p - NOT STARTED
 
 ## Prototüüp
