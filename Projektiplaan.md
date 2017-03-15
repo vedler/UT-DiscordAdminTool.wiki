@@ -16,7 +16,10 @@ Võtted: 1.10, 2.10, 3.6 - 10p - DONE
 ### Etapp 2
 
 Esialgne kasutajasüsteem, sisselogimine,  kasutajate kuvamine, rakenduse testkeskkonna üles seadmine
-Võtted: 1.1, 1.2, 2.9, 1.8, 1.3, 3.5 - 13p - NOT STARTED
+Võtted: 1.1, 1.2, 2.9, 1.8, 1.3, 3.5 - 13p - PARTIALLY FINISHED
+
+Tehtud: rakenduse testkeskkonna üles seadmine Azureis, esialgne visuaalne pool logimise ja registreerimise lehtedel
+Edasi lükatud: Andmebaasiga seotud osad
 
 ### Etapp 3
 
