@@ -1,8 +1,8 @@
 Uue testkeskkonna leiab siit:
 [http://84.50.170.57:8080/](http://84.50.170.57:8080/) 
 
-Täidetud etapid ning kiired seletused:
-* * 
+Täidetud etapid ning lühi-seletused:
+
 * 1.2 Andmebaasi andmete esitamine
   * Profile page ning ka super-admin kasutaja all kõigi kasutajate vaade
   * Kõrvalmärkuseks see, et läksime üle MongoDB peale
