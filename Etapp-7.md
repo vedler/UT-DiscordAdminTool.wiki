@@ -2,9 +2,12 @@
 
 Uue testkeskkonna leiab siit:
 [http://84.50.170.57:8080/](http://84.50.170.57:8080/) 
+
 Etapi commiti leiab siit: [e143cd3](e143cd32348d4bb9499d79de68b8847b565d5db6)
 
-Täidetud etapid ning lühi-seletused:
+***
+
+### Täidetud etapid ning seletused
 
 * 1.2 Andmebaasi andmete esitamine
   * Profile page ning ka super-admin kasutaja all kõigi kasutajate vaade
